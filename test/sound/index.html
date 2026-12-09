@@ -3,4 +3,52 @@
 <body>
 <div class="t"><p>메인 BGM: Ganymede (현재)</p><audio controls preload="none"><source src="title.m4a" type="audio/mp4"><source src="title.mp3" type="audio/mpeg"></audio></div>
 <div class="t"><p>효과음 적용본 (현재)</p><audio controls preload="none"><source src="sfx.m4a" type="audio/mp4"><source src="sfx.mp3" type="audio/mpeg"></audio></div>
+<h2 style="font-size:17px;margin-top:28px">NES 효과음 (Arkanoid·Lunar Pool 기준)</h2>
+<p style="opacity:.7">원작 효과음을 프레임(1/60초)마다 분석해 음높이·듀티·볼륨을 맞춘 뒤, 직접 만든 NES 음원칩(APU) 렌더러로 새로 만든 소리입니다. 원작 녹음은 들어 있지 않습니다.</p>
+<h3 style="font-size:15px;margin:22px 0 4px">벽 튕김</h3>
+<div class="t"><p>1. Arkanoid 공-패들 (520 Hz, 3프레임 켜짐·1프레임 꺼짐 반복)</p><audio controls preload="none"><source src="nes/bounce-1.m4a" type="audio/mp4"><source src="nes/bounce-1.mp3" type="audio/mpeg"></audio></div>
+<div class="t"><p>2. Arkanoid 공-패들, 듀티 25%</p><audio controls preload="none"><source src="nes/bounce-2.m4a" type="audio/mp4"><source src="nes/bounce-2.mp3" type="audio/mpeg"></audio></div>
+<div class="t"><p>3. Lunar Pool 고음 톤 (2.43 kHz) 짧게</p><audio controls preload="none"><source src="nes/bounce-3.m4a" type="audio/mp4"><source src="nes/bounce-3.mp3" type="audio/mpeg"></audio></div>
+<h3 style="font-size:15px;margin:22px 0 4px">적 충돌 (약)</h3>
+<div class="t"><p>1. Arkanoid 공-벽돌 (777 Hz)</p><audio controls preload="none"><source src="nes/hit_light-1.m4a" type="audio/mp4"><source src="nes/hit_light-1.mp3" type="audio/mpeg"></audio></div>
+<div class="t"><p>2. Arkanoid 공-벽돌, 듀티 12.5%</p><audio controls preload="none"><source src="nes/hit_light-2.m4a" type="audio/mp4"><source src="nes/hit_light-2.mp3" type="audio/mpeg"></audio></div>
+<div class="t"><p>3. Arkanoid 공-벽돌, 반음 2개 위</p><audio controls preload="none"><source src="nes/hit_light-3.m4a" type="audio/mp4"><source src="nes/hit_light-3.mp3" type="audio/mpeg"></audio></div>
+<h3 style="font-size:15px;margin:22px 0 4px">적 충돌 (강)</h3>
+<div class="t"><p>1. Arkanoid 공-벽돌, 완전4도 아래 + 잡음 2프레임</p><audio controls preload="none"><source src="nes/hit_heavy-1.m4a" type="audio/mp4"><source src="nes/hit_heavy-1.mp3" type="audio/mpeg"></audio></div>
+<div class="t"><p>2. Arkanoid 공-벽돌, 1옥타브 아래</p><audio controls preload="none"><source src="nes/hit_heavy-2.m4a" type="audio/mp4"><source src="nes/hit_heavy-2.mp3" type="audio/mpeg"></audio></div>
+<h3 style="font-size:15px;margin:22px 0 4px">보스 피격</h3>
+<div class="t"><p>1. Arkanoid 공-은색 벽돌 (2.07 kHz)</p><audio controls preload="none"><source src="nes/boss_hit-1.m4a" type="audio/mp4"><source src="nes/boss_hit-1.mp3" type="audio/mpeg"></audio></div>
+<div class="t"><p>2. Arkanoid 은색 벽돌, 1옥타브 아래 + 듀티 25%</p><audio controls preload="none"><source src="nes/boss_hit-2.m4a" type="audio/mp4"><source src="nes/boss_hit-2.mp3" type="audio/mpeg"></audio></div>
+<div class="t"><p>3. Arkanoid 은색 벽돌 + 패들 음 겹침</p><audio controls preload="none"><source src="nes/boss_hit-3.m4a" type="audio/mp4"><source src="nes/boss_hit-3.mp3" type="audio/mpeg"></audio></div>
+<h3 style="font-size:15px;margin:22px 0 4px">적 처치</h3>
+<div class="t"><p>1. Arkanoid 음 모양으로 내려가는 3음 + 잡음</p><audio controls preload="none"><source src="nes/kill-1.m4a" type="audio/mp4"><source src="nes/kill-1.mp3" type="audio/mpeg"></audio></div>
+<div class="t"><p>2. Lunar Pool 고음 톤 (2.43 kHz, 원래 길이)</p><audio controls preload="none"><source src="nes/kill-2.m4a" type="audio/mp4"><source src="nes/kill-2.mp3" type="audio/mpeg"></audio></div>
+<div class="t"><p>3. Arkanoid 은색 벽돌, 반음 5개 위</p><audio controls preload="none"><source src="nes/kill-3.m4a" type="audio/mp4"><source src="nes/kill-3.mp3" type="audio/mpeg"></audio></div>
+<h3 style="font-size:15px;margin:22px 0 4px">보스 처치</h3>
+<div class="t"><p>1. 잡음 긴 감쇠 + Arkanoid 음 모양 하강 5음</p><audio controls preload="none"><source src="nes/boss_kill-1.m4a" type="audio/mp4"><source src="nes/boss_kill-1.mp3" type="audio/mpeg"></audio></div>
+<div class="t"><p>2. 잡음 긴 감쇠 + 스윕 하강 (APU 스윕 유닛)</p><audio controls preload="none"><source src="nes/boss_kill-2.m4a" type="audio/mp4"><source src="nes/boss_kill-2.mp3" type="audio/mpeg"></audio></div>
+<h3 style="font-size:15px;margin:22px 0 4px">충격파·폭발</h3>
+<div class="t"><p>1. NES 잡음 채널, 긴 모드, 엔벌로프 감쇠</p><audio controls preload="none"><source src="nes/blast-1.m4a" type="audio/mp4"><source src="nes/blast-1.mp3" type="audio/mpeg"></audio></div>
+<div class="t"><p>2. NES 잡음 채널, 짧은(금속성) 모드</p><audio controls preload="none"><source src="nes/blast-2.m4a" type="audio/mp4"><source src="nes/blast-2.mp3" type="audio/mpeg"></audio></div>
+<h3 style="font-size:15px;margin:22px 0 4px">빔</h3>
+<div class="t"><p>1. 펄스 스윕 하강 (레이저 기준 음원 없음)</p><audio controls preload="none"><source src="nes/beam-1.m4a" type="audio/mp4"><source src="nes/beam-1.mp3" type="audio/mpeg"></audio></div>
+<div class="t"><p>2. 펄스 스윕 하강, 듀티 12.5%</p><audio controls preload="none"><source src="nes/beam-2.m4a" type="audio/mp4"><source src="nes/beam-2.mp3" type="audio/mpeg"></audio></div>
+<h3 style="font-size:15px;margin:22px 0 4px">던지기</h3>
+<div class="t"><p>1. Lunar Pool 큐 샷 구간 (2.43 kHz → 290 Hz)</p><audio controls preload="none"><source src="nes/throw-1.m4a" type="audio/mp4"><source src="nes/throw-1.mp3" type="audio/mpeg"></audio></div>
+<div class="t"><p>2. Lunar Pool 큐 샷, 1옥타브 아래</p><audio controls preload="none"><source src="nes/throw-2.m4a" type="audio/mp4"><source src="nes/throw-2.mp3" type="audio/mpeg"></audio></div>
+<h3 style="font-size:15px;margin:22px 0 4px">보스 등장</h3>
+<div class="t"><p>1. Arkanoid 징글 음색 (듀티 50%, 음마다 감쇠), 낮은 3음</p><audio controls preload="none"><source src="nes/boss_intro-1.m4a" type="audio/mp4"><source src="nes/boss_intro-1.mp3" type="audio/mpeg"></audio></div>
+<div class="t"><p>2. 같은 음색, 반음 하강 반복</p><audio controls preload="none"><source src="nes/boss_intro-2.m4a" type="audio/mp4"><source src="nes/boss_intro-2.mp3" type="audio/mpeg"></audio></div>
+<h3 style="font-size:15px;margin:22px 0 4px">승리</h3>
+<div class="t"><p>1. Arkanoid 징글 음색, 상승 아르페지오</p><audio controls preload="none"><source src="nes/win-1.m4a" type="audio/mp4"><source src="nes/win-1.mp3" type="audio/mpeg"></audio></div>
+<div class="t"><p>2. Arkanoid 공-벽돌 음 모양으로 올라가는 5음</p><audio controls preload="none"><source src="nes/win-2.m4a" type="audio/mp4"><source src="nes/win-2.mp3" type="audio/mpeg"></audio></div>
+<h3 style="font-size:15px;margin:22px 0 4px">패배</h3>
+<div class="t"><p>1. Arkanoid 징글 음색, 하강 + 스윕</p><audio controls preload="none"><source src="nes/loss-1.m4a" type="audio/mp4"><source src="nes/loss-1.mp3" type="audio/mpeg"></audio></div>
+<div class="t"><p>2. 느린 반음 하강 4음</p><audio controls preload="none"><source src="nes/loss-2.m4a" type="audio/mp4"><source src="nes/loss-2.mp3" type="audio/mpeg"></audio></div>
+<h3 style="font-size:15px;margin:22px 0 4px">버튼</h3>
+<div class="t"><p>1. Arkanoid 공-패들 첫 2프레임, 1옥타브 위</p><audio controls preload="none"><source src="nes/tap-1.m4a" type="audio/mp4"><source src="nes/tap-1.mp3" type="audio/mpeg"></audio></div>
+<div class="t"><p>2. Lunar Pool 고음 톤 2프레임</p><audio controls preload="none"><source src="nes/tap-2.m4a" type="audio/mp4"><source src="nes/tap-2.mp3" type="audio/mpeg"></audio></div>
+<h3 style="font-size:15px;margin:22px 0 4px">카드 선택</h3>
+<div class="t"><p>1. Arkanoid 공-벽돌 2음 (5도 위로)</p><audio controls preload="none"><source src="nes/pick-1.m4a" type="audio/mp4"><source src="nes/pick-1.mp3" type="audio/mpeg"></audio></div>
+<div class="t"><p>2. Lunar Pool 고음 톤 2음</p><audio controls preload="none"><source src="nes/pick-2.m4a" type="audio/mp4"><source src="nes/pick-2.mp3" type="audio/mpeg"></audio></div>
 </body></html>
