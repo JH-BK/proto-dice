@@ -146,10 +146,11 @@ const Preloader = /** @constructor */ function () { // eslint-disable-line no-un
 			if (!response.ok) {
 				return Promise.reject(new Error(`Failed loading file '${file}'`));
 			}
-			const tr = getTrackedResponse(response, tracker[file]);
-			if (raw) {
-				return Promise.resolve(tr);
+			if (raw) { /* pd: keep the compiled engine */
+				getTrackedResponse(response.clone(), tracker[file]).arrayBuffer();
+				return Promise.resolve(response);
 			}
+			const tr = getTrackedResponse(response, tracker[file]);
 			return tr.arrayBuffer();
 		});
 	}
